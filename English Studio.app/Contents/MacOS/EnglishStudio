@@ -1,23 +1,11 @@
 #!/bin/bash
 PORT=8321
+if curl -s --max-time 1 "http://localhost:$PORT/api/status" >/dev/null 2>&1; then
+  open "http://localhost:$PORT"; exit 0
+fi
 SELF_DIR="$(cd "$(dirname "$0")/../../.." && pwd)"
-APP_DIR=""
-for d in "$SELF_DIR/english-studio" "$HOME/Desktop/ITA-exam/english-studio" "$HOME/Desktop/english-studio"; do
-  [ -f "$d/serve.py" ] && APP_DIR="$d" && break
+for c in "$SELF_DIR/启动 English Studio.command" "$HOME/Desktop/ITA-exam/启动 English Studio.command"; do
+  if [ -f "$c" ]; then open "$c"; exit 0; fi
 done
-if [ -z "$APP_DIR" ]; then
-  osascript -e 'display alert "English Studio" message "找不到 english-studio 文件夹"'; exit 1
-fi
-mkdir -p "$APP_DIR/data"
-LOG="$APP_DIR/data/server.log"
-up() { curl -s --max-time 1 "http://localhost:$PORT/api/status" >/dev/null 2>&1; }
-if ! up; then
-  nohup /bin/zsh -lc "PORT=$PORT exec python3 '$APP_DIR/serve.py'" > "$LOG" 2>&1 &
-  for i in $(seq 1 60); do up && break; sleep 0.25; done
-fi
-if up; then
-  open "http://localhost:$PORT"
-else
-  ERR=$(tail -c 400 "$LOG" 2>/dev/null | tr '"' "'")
-  osascript -e "display alert \"English Studio 启动失败\" message \"$ERR\""
-fi
+osascript -e 'display alert "English Studio" message "找不到 启动 English Studio.command"'
+exit 1
