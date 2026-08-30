@@ -11,7 +11,7 @@ chmod +x run.sh
 ./run.sh
 ```
 
-首次运行会自动创建虚拟环境、安装依赖（fastapi / uvicorn / pypdf），然后：
+无需安装任何依赖 —— 纯 Python 标准库实现，macOS 自带的 python3 直接跑：
 
 - 本机访问 **http://localhost:8321**
 - 同一 Wi-Fi 下其他设备（iPad/手机）访问 `http://<你Mac的IP>:8321`（启动时会打印）
@@ -43,6 +43,6 @@ chmod +x run.sh
 
 ## 后续路线（已留好接口）
 
-- 图片 OCR 导入（`app/ingest.py` 预留）
+- 图片 OCR 导入（`app/ingest.py` 预留）；PDF 导入需可选组件 pypdf
 - 生词间隔重复复习（vocab 表已有 status 字段）
 - 语法专项课程 & ITA 模拟考官对练

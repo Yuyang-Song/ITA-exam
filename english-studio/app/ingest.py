@@ -60,7 +60,9 @@ def from_pdf(path: str) -> str:
     try:
         from pypdf import PdfReader
     except ImportError as e:
-        raise RuntimeError("需要 pypdf：pip install pypdf") from e
+        raise RuntimeError(
+            "PDF 导入需要可选组件 pypdf（终端跑一次：pip3 install --user pypdf）。"
+            "或者把 PDF 里的文字复制出来，用「粘贴文本」导入。") from e
     reader = PdfReader(path)
     pages = [(page.extract_text() or "") for page in reader.pages]
     return "\n\n".join(pages).strip()

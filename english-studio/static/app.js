@@ -396,12 +396,12 @@ async function doImport() {
     } else {
       const f = $("import-file").files[0];
       if (!f) throw new Error("请选择文件");
-      const fd = new FormData();
-      fd.append("notebook_id", nbId);
-      fd.append("organize", organize);
-      fd.append("hint", hint);
-      fd.append("file", f);
-      r = await api("/api/import/file", { method: "POST", body: fd });
+      const qs = `notebook_id=${nbId}&organize=${organize}&hint=${encodeURIComponent(hint)}`;
+      r = await api(`/api/import/file?${qs}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/octet-stream", "X-Filename": encodeURIComponent(f.name) },
+        body: f,
+      });
     }
     if (r.warning) toast("AI 整理失败，已原样保存：" + r.warning, 4000);
     else toast(r.used_ai ? "AI 已整理完成 ✓" : "已导入 ✓");
