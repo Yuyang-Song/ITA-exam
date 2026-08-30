@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>English Studio</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+<link rel="stylesheet" href="/static/style.css">
+<script src="/static/vendor/marked.min.js"></script>
+<script src="/static/vendor/purify.min.js"></script>
+</head>
+<body>
+<div id="layout">
+
+  <aside id="sidebar">
+    <div id="brand">📖 English Studio<small>你的英语学习工作台</small></div>
+    <div class="side-nav">
+      <div class="nav-item" id="nav-import" onclick="showView('import')">⬇️ <span>导入资料</span></div>
+      <div class="nav-item" id="nav-vocab" onclick="showView('vocab')">🔤 <span>生词本</span> <span class="count" id="vocab-count"></span></div>
+      <div class="nav-item" onclick="newNotebook()">➕ <span>新建笔记本</span></div>
+    </div>
+    <div id="tree"></div>
+    <div id="side-footer">
+      <span>AI</span>
+      <select id="provider-sel" onchange="saveProvider()">
+        <option value="claude">Claude Code</option>
+        <option value="codex">Codex</option>
+        <option value="mock">Mock(测试)</option>
+      </select>
+      <span id="provider-dot" title=""></span>
+    </div>
+  </aside>
+
+  <main id="main">
+    <div id="topbar">
+      <input id="note-title-input" placeholder="笔记标题" onchange="saveTitle()">
+      <button id="btn-edit" class="ghost" onclick="toggleEdit()">✏️ 编辑</button>
+      <button id="btn-new-note" class="ghost" onclick="newNoteInCurrent()">＋ 新笔记</button>
+      <button id="btn-del-note" class="ghost" onclick="deleteCurrentNote()">🗑</button>
+      <button id="btn-ai" onclick="toggleAI()">✨ AI 助教</button>
+    </div>
+
+    <div id="content-scroll">
+      <article id="reader"><div class="empty-hint">从左侧选择一篇笔记开始阅读<br>或点「⬇️ 导入资料」把文本 / 网页 / PDF 交给 AI 整理</div></article>
+
+      <div id="editor-wrap">
+        <textarea id="editor" spellcheck="false"></textarea>
+        <div style="margin-top:10px; display:flex; gap:8px;">
+          <button class="primary" onclick="saveEditor()">保存</button>
+          <button onclick="toggleEdit()">取消</button>
+        </div>
+      </div>
+
+      <section class="view" id="view-vocab">
+        <h1>🔤 生词本</h1>
+        <div id="vocab-list"></div>
+      </section>
+
+      <section class="view" id="view-import">
+        <h1>⬇️ 导入资料</h1>
+        <div class="tabs">
+          <button data-tab="text" class="active" onclick="importTab('text')">粘贴文本</button>
+          <button data-tab="url" onclick="importTab('url')">网页 URL</button>
+          <button data-tab="file" onclick="importTab('file')">上传文件 (.md .txt .pdf)</button>
+        </div>
+        <div class="form-row">
+          <label>导入到笔记本</label>
+          <select id="import-nb"></select>
+        </div>
+        <div class="form-row" id="row-text">
+          <label>原始文本</label>
+          <textarea id="import-text-area" placeholder="把要学习的英文材料粘贴到这里…"></textarea>
+        </div>
+        <div class="form-row" id="row-url" style="display:none">
+          <label>网页地址</label>
+          <input id="import-url" placeholder="https://…">
+        </div>
+        <div class="form-row" id="row-file" style="display:none">
+          <label>选择文件</label>
+          <input type="file" id="import-file" accept=".md,.txt,.markdown,.pdf">
+        </div>
+        <div class="form-row">
+          <label><input type="checkbox" id="import-organize" checked> 让 AI 整理成结构化笔记（不勾选则原样保存）</label>
+          <input id="import-hint" placeholder="（可选）告诉 AI 怎么整理，例如：按考试任务分节、重点标出口语句型">
+        </div>
+        <button class="primary" id="btn-import" onclick="doImport()">开始导入</button>
+      </section>
+    </div>
+  </main>
+
+  <aside id="ai-drawer">
+    <div id="ai-head">✨ AI 助教 <button class="ghost" style="margin-left:auto" onclick="toggleAI()">✕</button></div>
+    <div id="ai-msgs"></div>
+    <div id="ai-input-row">
+      <textarea id="ai-input" placeholder="就当前笔记提问… (Cmd/Ctrl+Enter 发送)"></textarea>
+      <button class="primary" onclick="sendAI()">发送</button>
+    </div>
+  </aside>
+</div>
+
+<div id="sel-pop">
+  <button onclick="popSpeak()">🔊 发音</button>
+  <button onclick="popTranslate()">译 翻译</button>
+  <button onclick="popAddVocab()">＋ 生词</button>
+  <button onclick="popAskAI()">✨ 问 AI</button>
+</div>
+<div id="sel-trans"></div>
+<div id="toast"></div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

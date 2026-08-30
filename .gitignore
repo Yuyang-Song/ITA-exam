@@ -5,3 +5,11 @@
 KW-ITA-bkup/
 .revision-backups/
 .cursor/
+
+# english-studio (local app data)
+english-studio/.venv/
+english-studio/data/
+english-studio/app/__pycache__/
+__pycache__/
+*.pyc
+.DS_Store

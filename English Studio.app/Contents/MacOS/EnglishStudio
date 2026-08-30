@@ -1,0 +1,36 @@
+#!/bin/bash
+# English Studio launcher — starts the local server (if needed) and opens the browser.
+PORT=8321
+LOG="$HOME/Library/Logs/english-studio.log"
+
+SELF_DIR="$(cd "$(dirname "$0")/../../.." && pwd)"
+APP_DIR=""
+for d in "$SELF_DIR/english-studio" \
+         "$HOME/Desktop/ITA-exam/english-studio" \
+         "$HOME/Desktop/english-studio" \
+         "$HOME/Documents/ITA-exam/english-studio"; do
+  if [ -f "$d/run.sh" ]; then APP_DIR="$d"; break; fi
+done
+if [ -z "$APP_DIR" ]; then
+  osascript -e 'display alert "English Studio" message "找不到 english-studio 文件夹。请把 App 和 english-studio 放在同一个文件夹里。"'
+  exit 1
+fi
+
+up() { curl -s --max-time 1 "http://localhost:$PORT/api/status" >/dev/null 2>&1; }
+
+if ! up; then
+  if [ ! -d "$APP_DIR/.venv" ]; then
+    osascript -e 'display notification "首次启动：正在安装依赖，大约需要一分钟…" with title "English Studio"' || true
+  else
+    osascript -e 'display notification "正在启动服务…" with title "English Studio"' || true
+  fi
+  # login shell so PATH includes homebrew/claude etc.
+  nohup /bin/zsh -lc "cd '$APP_DIR' && PORT=$PORT ./run.sh" > "$LOG" 2>&1 &
+  for i in $(seq 1 240); do up && break; sleep 0.5; done
+fi
+
+if up; then
+  open "http://localhost:$PORT"
+else
+  osascript -e "display alert \"English Studio\" message \"服务启动失败。日志：$LOG\""
+fi
