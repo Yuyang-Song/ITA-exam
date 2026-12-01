@@ -1,0 +1,47 @@
+REINFORCEMENT LEARNING: LEARNING FROM FEEDBACK
+Five-minute practice script
+Stage directions in brackets are not spoken. Timing is approximate.
+
+[0:00–0:40 | Look at the audience.]
+Hi everyone. Imagine that you are learning to shoot a basketball. You take a shot, and you miss. You try a slightly different angle, and this time the ball goes in. 
+
+Computers can learn through a similar feedback process. Today, I’ll explain reinforcement learning, or RL, and how we use it to train a large language model. A large language model is a system that generates text, like a chatbot’s answers.
+
+[0:40–1:25 | Point to the definition, then the top row.]
+Reinforcement learning is a type of machine learning in which a learner tries actions and uses rewards to learn which actions work better. The goal is to earn higher rewards over repeated attempts.
+
+Let’s look at the top row. The learner is a person practicing basketball. The action is taking a shot. The reward is feedback about the result, such as scoring a point. The person then adjusts their aim and tries again.
+
+
+
+[1:25–2:15 | Point to the bottom row, moving left to right.]
+Now let’s connect this to language models. We start with a model that already has basic language abilities. Reinforcement learning can help improve how it responds.
+
+First, the model receives a prompt, or an instruction, and generates an answer. In the first formula, x is the prompt, and y is an answer sampled from the model’s probabilities. Our example asks: What is two plus three?
+
+Imagine that, on different attempts, the model produces four or five. Next, a checker evaluates each answer. We can define a reward of one for the correct answer, five, and zero for the incorrect answer, four. 
+
+[2:15–3:05 | Point to the reward formula, then “Feedback sources.”]
+So, what exactly is a reward? It is a numerical score that tells the training system how well an answer meets a goal. The model does not feel happy when it gets a point.
+
+Where does that score come from? For a math problem, a program can check the answer. 
+
+But some questions have many reasonable answers. For example, which explanation is more helpful to a beginner? People can compare answers, and we can train a separate scoring model using those preferences. That scoring model can then provide rewards for new answers. This is one common approach to reinforcement learning from human feedback.
+
+[3:05–4:05 | Point to θ and “maximize E[r],” then trace the loop.]
+Finally, how does the model actually learn? Giving an answer a score is only the feedback step. A training algorithm must use that feedback to change the model.
+
+The model contains adjustable numbers called weights, represented by theta. They affect which words it is likely to generate. The last formula says: maximize the expected reward. Expected reward means the average score across many prompts and generated answers. The training algorithm makes small changes to the weights to increase that average.
+
+This resembles adjusting your aim. People and computers learn differently, but the feedback loop is similar.
+
+The training system repeats this loop across many prompts and answers. 
+
+[4:05–5:00 | Point to “Does the reward match the goal?”, then look at the audience.]
+There is one important limitation: the reward must match what we actually want. Suppose we give higher scores just for longer answers. The model might learn to write more words without becoming more helpful. 
+
+Before we finish, imagine that we score an answer but never update the model. Have we trained it? [Pause for two seconds.] No. We have evaluated it, but we have not changed how it produces future answers.
+
+To summarize, reinforcement learning has three main steps: try an action, receive a reward, and adjust. In language model training, that means generating an answer, scoring it, and updating the model’s weights. Repeating this process makes higher-reward answers more likely.
+
+Thank you. What questions do you have?

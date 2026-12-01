@@ -19,6 +19,10 @@
 
 ## 轻松玩转 ITA
 
+### 本地课程补充资料
+
+[Canvas Statista 资料库](Tasks/Statista-Canvas/README.md)：73 份课程原件，包含 55 份图表练习、主题讲义和总结指导，附可检索文本、原图及来源索引，供 agent 整理 summary、表达和 example。
+
 ### 快速获取文件
 
 1.  **打包下载:**

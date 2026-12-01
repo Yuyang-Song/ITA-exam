@@ -1,0 +1,1074 @@
+[
+  {
+    "id": "topic-01",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16431176",
+    "downloaded_filename": "Statista Infographics-AI.docx",
+    "original": "originals/topics/Statista Infographics-AI.docx",
+    "text": "extracted/topic-01/text.txt",
+    "images": [
+      "extracted/topic-01/image1.jpeg",
+      "extracted/topic-01/image2.jpeg"
+    ],
+    "hyperlinks": [
+      "https://www.statista.com/chart/35816/main-uses-ai-job-application/",
+      "https://www.statista.com/chart/36038/news-platforms-us/"
+    ],
+    "bytes": 935413,
+    "sha256": "6b643fa2f821f12dcd34c6531ca91b3641de04dae4c6d0a0a43e16ee92d50802"
+  },
+  {
+    "id": "topic-02",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397454",
+    "downloaded_filename": "Statista Infographics Related to Age.docx",
+    "original": "originals/topics/Statista Infographics Related to Age.docx",
+    "text": "extracted/topic-02/text.txt",
+    "images": [
+      "extracted/topic-02/image1.jpeg",
+      "extracted/topic-02/image2.jpeg",
+      "extracted/topic-02/image3.jpeg",
+      "extracted/topic-02/image4.jpeg",
+      "extracted/topic-02/image5.jpeg",
+      "extracted/topic-02/image6.jpeg"
+    ],
+    "hyperlinks": [
+      "https://www.statista.com/chart/17068/milestones-of-adulthood-reached-uk/",
+      "https://www.statista.com/chart/20056/prescription",
+      "https://www.statista.com/chart/35486/change-in-life-expectancy-at-birth-in-g20-countries-since-1960/",
+      "https://www.statista.com/chart/35523/evolution-retirement-age-oecd/",
+      "https://www.statista.com/chart/35590/number-of-centenarians-in-the-united-states/",
+      "https://www.statista.com/chart/5814/the-months-of-the-year-with-the-most-births/"
+    ],
+    "bytes": 2144178,
+    "sha256": "7969ce14118a0bd68c039ee371e4e9c413e647fca2cdf77e081817570d82e038"
+  },
+  {
+    "id": "topic-03",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397466",
+    "downloaded_filename": "Summarizing_Infographics_for_ITA_Screening.docx",
+    "original": "originals/topics/Summarizing_Infographics_for_ITA_Screening.docx",
+    "text": "extracted/topic-03/text.txt",
+    "images": [],
+    "hyperlinks": [
+      "https://www.statista.com/chart/8376/the-most--and-least--worthwhile-degrees/"
+    ],
+    "bytes": 31601,
+    "sha256": "25c1be8abc3f413cf1bbd9d525fee01a2a4932f8caf33053de8e878d162ae1ba"
+  },
+  {
+    "id": "topic-04",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397460",
+    "downloaded_filename": "Statista- Overconsumption- How Many People Buy Clothes They Never Wear_.docx",
+    "original": "originals/topics/Statista- Overconsumption- How Many People Buy Clothes They Never Wear_.docx",
+    "text": "extracted/topic-04/text.txt",
+    "images": [
+      "extracted/topic-04/image1.jpeg"
+    ],
+    "hyperlinks": [
+      "https://www.statista.com/chart/30370/estimated-share-of-global-e-commerce-revenue-by-segment/",
+      "https://www.statista.com/global-consumer-survey/surveys/"
+    ],
+    "bytes": 413420,
+    "sha256": "e1b7c3b88b505ffad5c7c5643685c218ffbbae5be8e7c6a64938cef0becb41b4"
+  },
+  {
+    "id": "topic-05",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397461",
+    "downloaded_filename": "Statista- Clothes Top Second-Hand Purchases in the U.S..docx",
+    "original": "originals/topics/Statista- Clothes Top Second-Hand Purchases in the U.S..docx",
+    "text": "extracted/topic-05/text.txt",
+    "images": [
+      "extracted/topic-05/image1.jpeg"
+    ],
+    "hyperlinks": [
+      "https://www.statista.com/global-consumer-survey/tool/10/gcs_usa_202204/?bars=1&index=0&absolute=1&missing=0&heatmap=0&rows%5B0%5D=v0283_ecom_usedgoods&tgeditor=0"
+    ],
+    "bytes": 501081,
+    "sha256": "ea421cbea368b478c4e3aca0a2e37980f13b39456791a9a58087f564555698ef"
+  },
+  {
+    "id": "topic-06",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397463",
+    "downloaded_filename": "Dupes Infographic .docx",
+    "original": "originals/topics/Dupes Infographic .docx",
+    "text": "extracted/topic-06/text.txt",
+    "images": [
+      "extracted/topic-06/image1.jpeg"
+    ],
+    "hyperlinks": [
+      "https://www.statista.com/chart/35434/us-respondents-purchased-dupes-following-categories/"
+    ],
+    "bytes": 434442,
+    "sha256": "b264bab00ab130c27fb916349c54c3ba8cddf9a86b414cb1e68d2268cdd9afd0"
+  },
+  {
+    "id": "topic-07",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397464",
+    "downloaded_filename": "Clothes-Durability Infographic.docx",
+    "original": "originals/topics/Clothes-Durability Infographic.docx",
+    "text": "extracted/topic-07/text.txt",
+    "images": [
+      "extracted/topic-07/image1.jpeg"
+    ],
+    "hyperlinks": [
+      "https://www.statista.com/chart/35350/importance-of-durability-apparel-clothing/"
+    ],
+    "bytes": 467467,
+    "sha256": "46e5dc1123b0462243d100bfc7beea23851dd79e10f5844b4bcc22b99a6c18b9"
+  },
+  {
+    "id": "topic-08",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397465",
+    "downloaded_filename": "28) Wearables.docx",
+    "original": "originals/topics/28) Wearables.docx",
+    "text": "extracted/topic-08/text.txt",
+    "images": [
+      "extracted/topic-08/image1.jpg"
+    ],
+    "hyperlinks": [],
+    "bytes": 177699,
+    "sha256": "1541cecb32d3c32202bc0e8f5b448901220fa0bc7eefccc88e5a31b1c1af4712"
+  },
+  {
+    "id": "topic-09",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16475387",
+    "downloaded_filename": "Statista Money Infographics .docx",
+    "original": "originals/topics/Statista Money Infographics .docx",
+    "text": "extracted/topic-09/text.txt",
+    "images": [
+      "extracted/topic-09/image1.jpeg",
+      "extracted/topic-09/image2.jpeg"
+    ],
+    "hyperlinks": [
+      "https://www.statista.com/chart/34510/wages-in-textile-producing-countries/?srsltid=AU7gw4VXTErYfIqJdYHBoVTiM7DNAs2O8Vf6DY2RJKcNr-3pYYdsugYr",
+      "https://www.statista.com/chart/34535/reasons-to-rent-rather-than-buy-a-home/"
+    ],
+    "bytes": 881956,
+    "sha256": "9d2201f561919be13b86c8c2aa753f6843919063bf97d7020b3f876faeb59edf"
+  },
+  {
+    "id": "topic-10",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16483025",
+    "downloaded_filename": "Statista Infographics Housing .docx",
+    "original": "originals/topics/Statista Infographics Housing .docx",
+    "text": "extracted/topic-10/text.txt",
+    "images": [
+      "extracted/topic-10/image1.jpeg",
+      "extracted/topic-10/image2.jpeg",
+      "extracted/topic-10/image3.jpeg",
+      "extracted/topic-10/image4.jpeg",
+      "extracted/topic-10/image5.jpeg"
+    ],
+    "hyperlinks": [
+      "https://www.statista.com/chart/16902/least-affordable-cities-for-housing-worldwide/",
+      "https://www.statista.com/chart/34534/median-house-price-versus-median-income-in-the-us/",
+      "https://www.statista.com/chart/36355/homebuying-intentions-among-young-americans/",
+      "https://www.statista.com/chart/36480/europ",
+      "https://www.statista.com/chart/36480/europeans-rank-housing-pressures/",
+      "https://www.statista.com/chart/36637/house-prices-and-rents-are-on-different-tracks-in-europe/"
+    ],
+    "bytes": 2311205,
+    "sha256": "6febd0b9d784ec9275c4813bf213ce2653fc74f03ff6060ef2fc77e05213d851"
+  },
+  {
+    "id": "topic-11",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16496207",
+    "downloaded_filename": "Pets_Animals (Questions, Vocab, Grammar, Statista) (1).docx",
+    "original": "originals/topics/Pets_Animals (Questions, Vocab, Grammar, Statista) (1).docx",
+    "text": "extracted/topic-11/text.txt",
+    "images": [
+      "extracted/topic-11/image1.jpeg",
+      "extracted/topic-11/image2.jpeg",
+      "extracted/topic-11/image3.jpeg",
+      "extracted/topic-11/image4.jpeg",
+      "extracted/topic-11/image5.jpeg",
+      "extracted/topic-11/image6.jpeg"
+    ],
+    "hyperlinks": [
+      "https://www.statista.com/chart/25590/which-animals-could-you-beat-in-a-fight/?srsltid=AU7gw4Xlbtvojbf9TQUh2hl7epCk53xHmWhkSArWMTlq6f02WyertHnN",
+      "https://www.statista.com/chart/28544/most-popular-halloween-costumes-for-pets/?srsltid=AU7gw4WJbLEP2m4Pv7hAlwDHZQBzyGhO6YoFqiOOX56WFsnlpiItAL3I",
+      "https://www.statista.com/chart/28906/dog-vs-cat-ownership-in-selected-countries/?srsltid=AU7gw4WK5d_WqG2_xSnRZDkJKcBy6R127Ah1Vr8IEih1RiwcnDRf1ESA",
+      "https://www.statista.com/chart/30108/channels-of-pet-acquisition-us/?srsltid=AU7gw4Vz49RwbuylwrfXewqD8OUn85diwQJk660iYtJ7wsIjMR-aqYM9",
+      "https://www.statista.com/chart/30545/survey-on-indoor-or-outdoor-pets/?srsltid=AU7gw4VvtSL1a630kDn8MYuO8hXkOsJXhWTjAo24UD_-z1L76zGS8dnH",
+      "https://www.statista.com/chart/33261/share-of-respondents-with-a-dog/?srsltid=AU7gw4U1DQbMUqQZF1Ud6KNRG88eZ3KW2l59Bu6gkyehHLfj3giETNP-"
+    ],
+    "bytes": 2536899,
+    "sha256": "d068defd7bb66a7894182f469d3459ef3d401097026216b854dcc9919a85e6f7"
+  },
+  {
+    "id": "topic-12",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16503804",
+    "downloaded_filename": "Weddings (Conversation, Vocab, Grammar, Statista) (1).docx",
+    "original": "originals/topics/Weddings (Conversation, Vocab, Grammar, Statista) (1).docx",
+    "text": "extracted/topic-12/text.txt",
+    "images": [
+      "extracted/topic-12/image1.jpeg",
+      "extracted/topic-12/image2.jpeg",
+      "extracted/topic-12/image3.jpeg",
+      "extracted/topic-12/image4.jpeg"
+    ],
+    "hyperlinks": [
+      "https://www.statista.com/chart/19119/global-marriage-ages/",
+      "https://www.statista.com/chart/26828/countries-where-the-most-respondents-said-they-were-married-or-in-a-relationship/",
+      "https://www.statista.com/chart/32638/average-cost-of-a-wedding/",
+      "https://www.statista.com/chart/7031/americans-are-tying-the-knot-older-than-ever/"
+    ],
+    "bytes": 1876073,
+    "sha256": "c77d518ac35c5306b34c443ffd94514a38ed3d657288c9061ad2d03c4878ed19"
+  },
+  {
+    "id": "topic-13",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16518189",
+    "downloaded_filename": "Time_Management_Procrastination_GrammarVocabStatista_Handout.docx",
+    "original": "originals/topics/Time_Management_Procrastination_GrammarVocabStatista_Handout.docx",
+    "text": "extracted/topic-13/text.txt",
+    "images": [
+      "extracted/topic-13/image1.png",
+      "extracted/topic-13/image2.jpeg",
+      "extracted/topic-13/image3.jpeg"
+    ],
+    "hyperlinks": [
+      "https://www.statista.com/chart/17356/work-distractions/",
+      "https://www.statista.com/chart/30968/measures-taken-to-manage-screen-time/"
+    ],
+    "bytes": 964707,
+    "sha256": "7b1b627298d1d337842a5a5efc59fa92306af5710f065294e6c6ecfb3bf2075c"
+  },
+  {
+    "id": "topic-14",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16527383",
+    "downloaded_filename": "Streaming_Statista_ITA_Speaking_Handout.docx",
+    "original": "originals/topics/Streaming_Statista_ITA_Speaking_Handout.docx",
+    "text": "extracted/topic-14/text.txt",
+    "images": [
+      "extracted/topic-14/image1.png"
+    ],
+    "hyperlinks": [
+      "https://www.statista.com/chart/36724/share-of-respondents-who-have-used-the-following-types-of-streaming-in-the-past-12-months/"
+    ],
+    "bytes": 489263,
+    "sha256": "e173e99c9ffe82690e46cea7cd03f9ad334aa49cf2ffeae1e4113c14b0c39039"
+  },
+  {
+    "id": "topic-15",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397490",
+    "downloaded_filename": "Social Media Infographics .docx",
+    "original": "originals/topics/Social Media Infographics .docx",
+    "text": "extracted/topic-15/text.txt",
+    "images": [
+      "extracted/topic-15/image1.jpeg",
+      "extracted/topic-15/image2.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 983355,
+    "sha256": "1670397e4b1a2d5fe1b04fba2fa757a0e7ec12fbd2e633ec251d561c1a6075b4"
+  },
+  {
+    "id": "topic-16",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16539910",
+    "downloaded_filename": "Statista--Teachers and Education .docx",
+    "original": "originals/topics/Statista--Teachers and Education .docx",
+    "text": "extracted/topic-16/text.txt",
+    "images": [
+      "extracted/topic-16/image1.jpeg",
+      "extracted/topic-16/image2.jpeg",
+      "extracted/topic-16/image3.jpeg",
+      "extracted/topic-16/image4.jpeg",
+      "extracted/topic-16/image5.jpeg",
+      "extracted/topic-16/image6.jpeg",
+      "extracted/topic-16/image7.jpeg",
+      "extracted/topic-16/image8.png",
+      "extracted/topic-16/image9.jpeg",
+      "extracted/topic-16/image10.jpeg"
+    ],
+    "hyperlinks": [
+      "https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2025/06/202506041612700081.pdf",
+      "https://edworkingpapers.com/sites/default/files/ai22-631.pdf",
+      "https://resources.ipsos.com/rs/297-CXJ-795/images/Education_Monitor_2024.pdf?version=0&aliId=eyJpIjoiN3BONVwveVZyNXpuVW5EZlYiLCJ0IjoiR2pqZjVRVzhxQVNHelNJYXdKS2hJdz09In0%253D",
+      "https://unesdoc.unesco.org/ark:/48223/pf0000387001/PDF/387001eng.pdf.multi",
+      "https://www.apa.org/pubs/journals/releases/amp-amp0001348.pdf",
+      "https://www.emolument.com/career_advice/is_degree_worth_it/",
+      "https://www.ipsos.com/sites/default/files/ct/news/documents/2025-08/Education_Monitor_2025%20%281%29.pdf",
+      "https://www.nea.org/nea-today/all-news-articles/class-sizes-growing-issue-among-educators/",
+      "https://www.norc.org/research/library/survey--few-americans-would-encourage-a-young-person-to-become-a.html",
+      "https://www.npr.org/2023/03/25/1166059888/what-we-know-about-teacher-shortages-and-how-to-address-them/",
+      "https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/09/education-at-a-glance-2025_c58fc9ae/1c0d9c79-en.pdf",
+      "https://www.oecd.org/en/publications/pisa-2025-results-volume-i_73451bc5-en/full-report/foreword_785d12f3.html",
+      "https://www.pewresearch.org/social-trends/wp-content/uploads/sites/3/2024/04/ST_24.04.04_teacher-survey_topline.pdf",
+      "https://www.statista.com/chart/19210/salary-levels-for-elementaty-primary-school-teachers/",
+      "https://www.statista.com/chart/28158/student-teacher-ratio-in-selected-countries/?srsltid=AYCX9vLwrl6OZ9Crbr3fYcNWPFYaatfrFowYQATokUSehKb23XK23H_l",
+      "https://www.statista.com/chart/31722/global-teacher-shortage/?srsltid=AYCX9vIxHGwPBJ_OYDlp5ESyM9hp9JIq-suhvhfp0TByw4Rwq6WFYi0-",
+      "https://www.statista.com/chart/33184/current-and-future-quality-of-the-public-k-12-education-system-in-the-us/?srsltid=AYCX9vLblhHRHq6gOdFPHU8r5bP0oP3ipIy6PgAklCtT1hzp34den-W5",
+      "https://www.statista.com/chart/33604/greatest-challenges-facing-different-education-systems/?srsltid=AYCX9vJdNVZ2nzKgeAsEKz2YBXWU1SfZG0wh3UiH-rrL3s7uSupyApOw",
+      "https://www.statista.com/chart/35134/us-f-1-visas-issued-in-h1/",
+      "https://www.statista.com/chart/35140/international-students-by-region-of-origin-and-country-of-study/?srsltid=AYCX9vJEfvtB-DZ9B2AmDfFyg0Bx8IYi6zSs0vZsbARJ0cP0C2eyPd9T",
+      "https://www.statista.com/chart/35426/how-americans-want-ai-to-support-them/",
+      "https://www.statista.com/chart/35719/satisfaction-education-system/",
+      "https://www.statista.com/chart/36592/personal-use-of-ai-tool-for-education-and-learning/",
+      "https://www.statista.com/chart/36743/ai-tool-adoption-by-education-level/",
+      "https://www.statista.com/chart/8376/the-most--and-least--worthwhile-degrees/?srsltid=AYCX9vKrxf_g_gHSXE2jEo_K2W1343IGPi90GSEELUAQ6x-RNSLzMbKE",
+      "https://www.statista.com/consumer-insights/consumer-ai/01a1869c-7676-73e0-a1eb-142e4bbb0a9c/",
+      "https://www.statista.com/global-consumer-survey/tool/10/gcs_usa_202602/?index=0&absolute=1&population=1&missing=0&rows%5B0%5D=v0454_mark_aiadoption&tgeditor=0",
+      "https://www.statista.com/map/oecd/",
+      "https://www.statista.com/topics/10446/chatgpt/",
+      "https://www.statista.com/topics/12130/k-12-education-in-the-united-states/",
+      "https://www.statista.com/topics/12403/anthropic/",
+      "https://www.statista.com/topics/13628/artificial-intelligence-in-american-education/",
+      "https://www.statista.com/topics/13734/international-students-in-the-united-states/",
+      "https://www.statista.com/topics/3855/education-in-europe/",
+      "https://www.statista.com/topics/5994/the-coronavirus-disease-covid-19-outbreak/",
+      "https://www.statista.com/topics/755/uk/",
+      "https://www.statista.com/topics/760/united-states/",
+      "https://www.statista.com/topics/7785/education-worldwide/",
+      "https://www.statista.com/topics/829/college-and-university/",
+      "https://www.unesco.org/en/articles/record-number-higher-education-students-highlights-global-need-recognition-qualifications/"
+    ],
+    "bytes": 3454156,
+    "sha256": "9946d0ed9bb54974c6b6702b6c83e501f209d59ca64a512b227363af5ecb99f5"
+  },
+  {
+    "id": "topic-17",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16567116",
+    "downloaded_filename": "Four Speaking Tasks - Practice #3 (Peer _s and AI Statista).docx",
+    "original": "originals/topics/Four Speaking Tasks - Practice #3 (Peer _s and AI Statista).docx",
+    "text": "extracted/topic-17/text.txt",
+    "images": [
+      "extracted/topic-17/image1.png",
+      "extracted/topic-17/image3.jpeg",
+      "extracted/topic-17/image2.png",
+      "extracted/topic-17/image4.png"
+    ],
+    "hyperlinks": [],
+    "bytes": 1764901,
+    "sha256": "8c91f24cca8c9e11da7f373852d535ef78bdebe422669c91acda8453e1dfe693"
+  },
+  {
+    "id": "topic-18",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16572863",
+    "downloaded_filename": "Thanskgiving Infographic .docx",
+    "original": "originals/topics/Thanskgiving Infographic .docx",
+    "text": "extracted/topic-18/text.txt",
+    "images": [
+      "extracted/topic-18/image1.jpeg"
+    ],
+    "hyperlinks": [
+      "https://www.statista.com/chart/26257/thanksgiving-celebrations/?srsltid=AYCX9vLVB07SHQ2rN9oh3l8VSIjc1mBOnH2cCpEKpVLLZVrvumTecy7U"
+    ],
+    "bytes": 410432,
+    "sha256": "5009ba80edc2f538ff609d8e418630bfd62ffe77fd065e49d37a1e37282aa9bf"
+  },
+  {
+    "id": "graph-01",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397496",
+    "downloaded_filename": "1) Big Tech Keeps Getting Bigger .docx",
+    "original": "originals/graphs/1) Big Tech Keeps Getting Bigger .docx",
+    "text": "extracted/graph-01/text.txt",
+    "images": [
+      "extracted/graph-01/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 316416,
+    "sha256": "be7359cdaf199975c420e3596a08527ceb8e0e66a4f0944112da7c60fb818b06"
+  },
+  {
+    "id": "graph-02",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397497",
+    "downloaded_filename": "3) E-books Still No Match For Printed Books .docx",
+    "original": "originals/graphs/3) E-books Still No Match For Printed Books .docx",
+    "text": "extracted/graph-02/text.txt",
+    "images": [
+      "extracted/graph-02/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 426500,
+    "sha256": "c6b6a7c9d5c681ef7343714afd07ced1b964e35cfcdeab3e337497a8d7e59e43"
+  },
+  {
+    "id": "graph-03",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397498",
+    "downloaded_filename": "4) How Loyal Are Smart Phone Users_.docx",
+    "original": "originals/graphs/4) How Loyal Are Smart Phone Users_.docx",
+    "text": "extracted/graph-03/text.txt",
+    "images": [
+      "extracted/graph-03/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 348492,
+    "sha256": "0aaff7ccec00eafe5edb7dc76283302969f7800776a680bc16395fb8290d161b"
+  },
+  {
+    "id": "graph-04",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397499",
+    "downloaded_filename": "6) Instagram-You just don't get it.docx",
+    "original": "originals/graphs/6) Instagram-You just don't get it.docx",
+    "text": "extracted/graph-04/text.txt",
+    "images": [
+      "extracted/graph-04/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 309718,
+    "sha256": "d8bfc6908d0970c711c5d0f3243cab2e119ee72e15b0e935f02e006128415465"
+  },
+  {
+    "id": "graph-05",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397500",
+    "downloaded_filename": "8) Ready For the Delivery Revolution_ .docx",
+    "original": "originals/graphs/8) Ready For the Delivery Revolution_ .docx",
+    "text": "extracted/graph-05/text.txt",
+    "images": [
+      "extracted/graph-05/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 399985,
+    "sha256": "71cdbdca7da38fe3778cbccc1e6b8c569e8c6dd9e15a385b41d8b47166925426"
+  },
+  {
+    "id": "graph-06",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397501",
+    "downloaded_filename": "10) The Countries Banning Plastic Bags .docx",
+    "original": "originals/graphs/10) The Countries Banning Plastic Bags .docx",
+    "text": "extracted/graph-06/text.txt",
+    "images": [
+      "extracted/graph-06/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 486590,
+    "sha256": "128d4783f64319ea34527f60616d5e169eaeff977eeb84cce0b01ef0e91319ff"
+  },
+  {
+    "id": "graph-07",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397502",
+    "downloaded_filename": "11) The Most and Least Trusted People in the World.docx",
+    "original": "originals/graphs/11) The Most and Least Trusted People in the World.docx",
+    "text": "extracted/graph-07/text.txt",
+    "images": [
+      "extracted/graph-07/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 328647,
+    "sha256": "a85c02f96defb4d2924f551d70302de6051c23bb4110174d2c7efaecaa4a34ba"
+  },
+  {
+    "id": "graph-08",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397503",
+    "downloaded_filename": "15) The Road to One Billion Users.docx",
+    "original": "originals/graphs/15) The Road to One Billion Users.docx",
+    "text": "extracted/graph-08/text.txt",
+    "images": [
+      "extracted/graph-08/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 307324,
+    "sha256": "3141440b34b016e20f2ee7569bc609b332c1404163bacfeae26d6896ca472bd7"
+  },
+  {
+    "id": "graph-09",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397504",
+    "downloaded_filename": "16) The Uneven Covid-19 Rollout.docx",
+    "original": "originals/graphs/16) The Uneven Covid-19 Rollout.docx",
+    "text": "extracted/graph-09/text.txt",
+    "images": [
+      "extracted/graph-09/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 480194,
+    "sha256": "e7472e3abbe8ccf47fc3861db2a2fb356128d746144b70ee809bd6f89a1c5854"
+  },
+  {
+    "id": "graph-10",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397505",
+    "downloaded_filename": "17) The World's Highest and Lowest Tuition Rates .docx",
+    "original": "originals/graphs/17) The World's Highest and Lowest Tuition Rates .docx",
+    "text": "extracted/graph-10/text.txt",
+    "images": [
+      "extracted/graph-10/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 372649,
+    "sha256": "a5dea7d95115a34aa68d5e104f4f1bbc915cc5ea023751d703b1094f436cf557"
+  },
+  {
+    "id": "graph-11",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397506",
+    "downloaded_filename": "18) US Inflation Hits Cars, Meats, and Lodging .docx",
+    "original": "originals/graphs/18) US Inflation Hits Cars, Meats, and Lodging .docx",
+    "text": "extracted/graph-11/text.txt",
+    "images": [
+      "extracted/graph-11/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 367806,
+    "sha256": "1387f0b0e4de91f445eeb2b48132b21f31f41af1851e85392c699d03769eb74f"
+  },
+  {
+    "id": "graph-12",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397507",
+    "downloaded_filename": "19) What's In The Cloud_ .docx",
+    "original": "originals/graphs/19) What's In The Cloud_ .docx",
+    "text": "extracted/graph-12/text.txt",
+    "images": [
+      "extracted/graph-12/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 383210,
+    "sha256": "086416882bf16f5151c962255157ff322f72ac53699ed12b5a9d333b12526c1d"
+  },
+  {
+    "id": "graph-13",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397508",
+    "downloaded_filename": "21) Where Pasta Is Not Always on the Menu.docx",
+    "original": "originals/graphs/21) Where Pasta Is Not Always on the Menu.docx",
+    "text": "extracted/graph-13/text.txt",
+    "images": [
+      "extracted/graph-13/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 360414,
+    "sha256": "06ca87b4741025fa3162ae217ca118c7681d4462968677bf94c130763e06e46c"
+  },
+  {
+    "id": "graph-14",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397509",
+    "downloaded_filename": "22) Where People Are Most Willing To Donate Blood .docx",
+    "original": "originals/graphs/22) Where People Are Most Willing To Donate Blood .docx",
+    "text": "extracted/graph-14/text.txt",
+    "images": [
+      "extracted/graph-14/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 206424,
+    "sha256": "3957de9ceb1277fff6bd441fa4003fab9acaca27f980b6e983ebe44a3e8a1f0a"
+  },
+  {
+    "id": "graph-15",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397510",
+    "downloaded_filename": "23) Where Teacher's Spend the Most Time in the Classroom.docx",
+    "original": "originals/graphs/23) Where Teacher's Spend the Most Time in the Classroom.docx",
+    "text": "extracted/graph-15/text.txt",
+    "images": [
+      "extracted/graph-15/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 364286,
+    "sha256": "33a47f32c50173b4986376ca3c96f0207892b1ca45e49ddd088f151d725908ba"
+  },
+  {
+    "id": "graph-16",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397511",
+    "downloaded_filename": "25) New Car Owners-Fuel Efficiency.docx",
+    "original": "originals/graphs/25) New Car Owners-Fuel Efficiency.docx",
+    "text": "extracted/graph-16/text.txt",
+    "images": [
+      "extracted/graph-16/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 111597,
+    "sha256": "8e7f271e61491b3244da742f15bfa9b187697779cbf2752f4a588ed1464ed87c"
+  },
+  {
+    "id": "graph-17",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397512",
+    "downloaded_filename": "26) Podcasts Rising in Prominence .docx",
+    "original": "originals/graphs/26) Podcasts Rising in Prominence .docx",
+    "text": "extracted/graph-17/text.txt",
+    "images": [
+      "extracted/graph-17/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 351574,
+    "sha256": "c5a31426265cd70fef196a7cb12251ed90e6cfc59161787fae7a612c4654b758"
+  },
+  {
+    "id": "graph-18",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397513",
+    "downloaded_filename": "27) The Countries that Love Coffee-to-go.docx",
+    "original": "originals/graphs/27) The Countries that Love Coffee-to-go.docx",
+    "text": "extracted/graph-18/text.txt",
+    "images": [
+      "extracted/graph-18/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 172785,
+    "sha256": "0376194b13cf044226d3c311f0d246cf6eaedfdeff5d2ef48ca649a3f4d52878"
+  },
+  {
+    "id": "graph-19",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397514",
+    "downloaded_filename": "28) Wearables-1.docx",
+    "original": "originals/graphs/28) Wearables-1.docx",
+    "text": "extracted/graph-19/text.txt",
+    "images": [
+      "extracted/graph-19/image1.jpg"
+    ],
+    "hyperlinks": [],
+    "bytes": 177699,
+    "sha256": "1541cecb32d3c32202bc0e8f5b448901220fa0bc7eefccc88e5a31b1c1af4712"
+  },
+  {
+    "id": "graph-20",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397515",
+    "downloaded_filename": "Countries-Highest Density of Robot Workers-Graph.docx",
+    "original": "originals/graphs/Countries-Highest Density of Robot Workers-Graph.docx",
+    "text": "extracted/graph-20/text.txt",
+    "images": [
+      "extracted/graph-20/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 450859,
+    "sha256": "e7327e0fee6b844c96ca50760c3c7125f98b6315e305636538ed9f810dca0dd6"
+  },
+  {
+    "id": "graph-21",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397516",
+    "downloaded_filename": "Family Matters-Graph.docx",
+    "original": "originals/graphs/Family Matters-Graph.docx",
+    "text": "extracted/graph-21/text.txt",
+    "images": [
+      "extracted/graph-21/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 366882,
+    "sha256": "9588d90ccda3a3741d8cf3b6b41a7e134733fab6aa6a0f7136cb941cef784bb0"
+  },
+  {
+    "id": "graph-22",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397517",
+    "downloaded_filename": "Delivery Options_ .docx",
+    "original": "originals/graphs/Delivery Options_ .docx",
+    "text": "extracted/graph-22/text.txt",
+    "images": [
+      "extracted/graph-22/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 460543,
+    "sha256": "9063e70e1c2efe5b832ff0bba48927ad88959a4817e0528eea13b77e1d3f8cf0"
+  },
+  {
+    "id": "graph-23",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397518",
+    "downloaded_filename": "English the Global Language .docx",
+    "original": "originals/graphs/English the Global Language .docx",
+    "text": "extracted/graph-23/text.txt",
+    "images": [
+      "extracted/graph-23/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 562694,
+    "sha256": "3234e757192cb1d7c009f0f007a9842dbec11b7eea6a00ade6bc9dba6ac72271"
+  },
+  {
+    "id": "graph-24",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397519",
+    "downloaded_filename": "Friendships- Less is more .docx",
+    "original": "originals/graphs/Friendships- Less is more .docx",
+    "text": "extracted/graph-24/text.txt",
+    "images": [
+      "extracted/graph-24/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 426903,
+    "sha256": "81e4060862ffdab06fb03303455472d5e2c6cd6275ab8bc2e641ddfb4522fb55"
+  },
+  {
+    "id": "graph-25",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397520",
+    "downloaded_filename": "Four Day Work Week .docx",
+    "original": "originals/graphs/Four Day Work Week .docx",
+    "text": "extracted/graph-25/text.txt",
+    "images": [
+      "extracted/graph-25/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 526102,
+    "sha256": "bdc950dce04d09be80cfeca6f50f5b1c7a1ac47694f4e9f84c75cc010e345cc0"
+  },
+  {
+    "id": "graph-26",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397521",
+    "downloaded_filename": "How the world commutes .docx",
+    "original": "originals/graphs/How the world commutes .docx",
+    "text": "extracted/graph-26/text.txt",
+    "images": [
+      "extracted/graph-26/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 594447,
+    "sha256": "adbcf284f63eb05d6042b18d7f8d6c4bc1f6e400ff9eb62316c2846b3ad0b572"
+  },
+  {
+    "id": "graph-27",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397522",
+    "downloaded_filename": "Meat and fish remain menus of choice.docx",
+    "original": "originals/graphs/Meat and fish remain menus of choice.docx",
+    "text": "extracted/graph-27/text.txt",
+    "images": [
+      "extracted/graph-27/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 410292,
+    "sha256": "5cece4692c232a7d9ff1d9e2997fac4a519701789286599ba82ae4d9d4d95902"
+  },
+  {
+    "id": "graph-28",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397523",
+    "downloaded_filename": "The rapid rise of TikTok.docx",
+    "original": "originals/graphs/The rapid rise of TikTok.docx",
+    "text": "extracted/graph-28/text.txt",
+    "images": [
+      "extracted/graph-28/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 533983,
+    "sha256": "ffe8b2782fae950a53d9e90fcbb4911418c3a942a8d525718d379c644a331a70"
+  },
+  {
+    "id": "graph-29",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397524",
+    "downloaded_filename": "What can make or break a job posting_.docx",
+    "original": "originals/graphs/What can make or break a job posting_.docx",
+    "text": "extracted/graph-29/text.txt",
+    "images": [
+      "extracted/graph-29/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 454384,
+    "sha256": "a70ed2b1a2e9325baab082121ab7279f466db3c76e16f1be3345dc10ccc21d3e"
+  },
+  {
+    "id": "graph-30",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397525",
+    "downloaded_filename": "What do you want to be when you grow up_.docx",
+    "original": "originals/graphs/What do you want to be when you grow up_.docx",
+    "text": "extracted/graph-30/text.txt",
+    "images": [
+      "extracted/graph-30/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 480108,
+    "sha256": "0810c319deda8e68d57d4dc3d2e954baff2c248854ef17e358410674e36b3934"
+  },
+  {
+    "id": "graph-31",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397526",
+    "downloaded_filename": "Why people are quitting their jobs .docx",
+    "original": "originals/graphs/Why people are quitting their jobs .docx",
+    "text": "extracted/graph-31/text.txt",
+    "images": [
+      "extracted/graph-31/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 396416,
+    "sha256": "b4d6c0c1caec7af8704f473afb3383e66684956672fe62558eecec5ea08cf0d6"
+  },
+  {
+    "id": "graph-32",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397527",
+    "downloaded_filename": "Workers want to stay put in home office .docx",
+    "original": "originals/graphs/Workers want to stay put in home office .docx",
+    "text": "extracted/graph-32/text.txt",
+    "images": [
+      "extracted/graph-32/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 419808,
+    "sha256": "37e1c4b5fdc932d45ba09e78ff3aacc9324f75748e3cf3b1e9ae5389616ce928"
+  },
+  {
+    "id": "graph-33",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397528",
+    "downloaded_filename": "33) The US Consumption Footprint.docx",
+    "original": "originals/graphs/33) The US Consumption Footprint.docx",
+    "text": "extracted/graph-33/text.txt",
+    "images": [
+      "extracted/graph-33/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 448567,
+    "sha256": "847f8c04949a9968cf8812f3e67ca4bc1b436058ca0aaf79335749db0f7123a3"
+  },
+  {
+    "id": "graph-34",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397529",
+    "downloaded_filename": "34) Electronics Industry Drives Robotics Revenu.docx",
+    "original": "originals/graphs/34) Electronics Industry Drives Robotics Revenu.docx",
+    "text": "extracted/graph-34/text.txt",
+    "images": [
+      "extracted/graph-34/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 388123,
+    "sha256": "44b1c9f8e5a3b17cc9e3260c6e5a136eec8795e73b590aa6ca937ebf65b33d8a"
+  },
+  {
+    "id": "graph-35",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397530",
+    "downloaded_filename": "35) Thanksgiving in 2023 .docx",
+    "original": "originals/graphs/35) Thanksgiving in 2023 .docx",
+    "text": "extracted/graph-35/text.txt",
+    "images": [
+      "extracted/graph-35/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 367591,
+    "sha256": "d728359479c0172f73dc5232dfcbd5f26fc6df36e78f4e58396afbe649411425"
+  },
+  {
+    "id": "graph-36",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397531",
+    "downloaded_filename": "36) Gifts For Friends & Family Top Black Friday Lists.docx",
+    "original": "originals/graphs/36) Gifts For Friends & Family Top Black Friday Lists.docx",
+    "text": "extracted/graph-36/text.txt",
+    "images": [
+      "extracted/graph-36/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 452491,
+    "sha256": "62a199f0192999096608bdb7d693a48d702abfac5889fedc6a911f158a0a215f"
+  },
+  {
+    "id": "graph-37",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397532",
+    "downloaded_filename": "37) Wardrobe Overload- Many People Buy Clothes They Never Wear.docx",
+    "original": "originals/graphs/37) Wardrobe Overload- Many People Buy Clothes They Never Wear.docx",
+    "text": "extracted/graph-37/text.txt",
+    "images": [
+      "extracted/graph-37/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 454526,
+    "sha256": "6ff2b49371fb1abf1ae436a90c5d39963d62d0cad2ce6312b950abe786f9dcb9"
+  },
+  {
+    "id": "graph-38",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397533",
+    "downloaded_filename": "38) Where Singles' Day Is Making Inroads.docx",
+    "original": "originals/graphs/38) Where Singles' Day Is Making Inroads.docx",
+    "text": "extracted/graph-38/text.txt",
+    "images": [
+      "extracted/graph-38/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 467127,
+    "sha256": "e1e75402b5f5d7a8831745c57ca1e251bc87953d86e61de42f7b29e2b413302e"
+  },
+  {
+    "id": "graph-39",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397534",
+    "downloaded_filename": "39) The Countries Which Have a Sweet Tooth.docx",
+    "original": "originals/graphs/39) The Countries Which Have a Sweet Tooth.docx",
+    "text": "extracted/graph-39/text.txt",
+    "images": [
+      "extracted/graph-39/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 552810,
+    "sha256": "47c3ca892036a157621c74e3c5302a4570b82a93e814d5eb42da08775156cb37"
+  },
+  {
+    "id": "graph-40",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397535",
+    "downloaded_filename": "40) STEM College Degrees Still Male-Dominated.docx",
+    "original": "originals/graphs/40) STEM College Degrees Still Male-Dominated.docx",
+    "text": "extracted/graph-40/text.txt",
+    "images": [
+      "extracted/graph-40/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 507140,
+    "sha256": "70be1844f535f360a6e64a6017dfb66f5d5e1d09fa821d4e54b0d89c073fad3d"
+  },
+  {
+    "id": "graph-41",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397536",
+    "downloaded_filename": "41) How Americans Take Advantage of 'Buy Now, Pay Later'.docx",
+    "original": "originals/graphs/41) How Americans Take Advantage of 'Buy Now, Pay Later'.docx",
+    "text": "extracted/graph-41/text.txt",
+    "images": [
+      "extracted/graph-41/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 523694,
+    "sha256": "9b3c8d4004cca3cc9ae2a1482a3e8b9f35a89067c7df45ef8f1bee51ed4356f2"
+  },
+  {
+    "id": "graph-42",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397537",
+    "downloaded_filename": "42) 2022 in demand jobs of next decade.png",
+    "original": "originals/graphs/42) 2022 in demand jobs of next decade.png",
+    "text": "extracted/graph-42/text.txt",
+    "images": [
+      "originals/graphs/42) 2022 in demand jobs of next decade.png"
+    ],
+    "hyperlinks": [],
+    "bytes": 417280,
+    "sha256": "a7763390d339648112e2f9c11065414b795465ec5917b50bf2777dd787f68786"
+  },
+  {
+    "id": "graph-43",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397538",
+    "downloaded_filename": "43) 2024 work while sick.png",
+    "original": "originals/graphs/43) 2024 work while sick.png",
+    "text": "extracted/graph-43/text.txt",
+    "images": [
+      "originals/graphs/43) 2024 work while sick.png"
+    ],
+    "hyperlinks": [],
+    "bytes": 789783,
+    "sha256": "3497bc45c2dd61f1ca1bd018fe6e4c1f38f9a60e08b32fa466f090ba8bce1a54"
+  },
+  {
+    "id": "graph-44",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397539",
+    "downloaded_filename": "44) 2024 website cookies.png",
+    "original": "originals/graphs/44) 2024 website cookies.png",
+    "text": "extracted/graph-44/text.txt",
+    "images": [
+      "originals/graphs/44) 2024 website cookies.png"
+    ],
+    "hyperlinks": [],
+    "bytes": 574868,
+    "sha256": "96676bef0d44662ed8ed79f5eca1385165ad832e9bbf5ff91ddf5c5fe04dd898"
+  },
+  {
+    "id": "graph-45",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397540",
+    "downloaded_filename": "45) 2024 popular wikepedia articles.png",
+    "original": "originals/graphs/45) 2024 popular wikepedia articles.png",
+    "text": "extracted/graph-45/text.txt",
+    "images": [
+      "originals/graphs/45) 2024 popular wikepedia articles.png"
+    ],
+    "hyperlinks": [],
+    "bytes": 726236,
+    "sha256": "d187062b460cf51ae82e1ec1f1ce0e36556f9baf9b7dce0bfb164770c6a086e6"
+  },
+  {
+    "id": "graph-46",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397541",
+    "downloaded_filename": "46) 2024 nobel prize gender.png",
+    "original": "originals/graphs/46) 2024 nobel prize gender.png",
+    "text": "extracted/graph-46/text.txt",
+    "images": [
+      "originals/graphs/46) 2024 nobel prize gender.png"
+    ],
+    "hyperlinks": [],
+    "bytes": 229206,
+    "sha256": "18b2c39787913cb3db4e48996981172ae77b15d5826e1688ca61023666fda5dc"
+  },
+  {
+    "id": "graph-47",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397542",
+    "downloaded_filename": "47) 2024 common cold remedies.png",
+    "original": "originals/graphs/47) 2024 common cold remedies.png",
+    "text": "extracted/graph-47/text.txt",
+    "images": [
+      "originals/graphs/47) 2024 common cold remedies.png"
+    ],
+    "hyperlinks": [],
+    "bytes": 699882,
+    "sha256": "e20b6b7eeedae3bda1c299d20d1c2e8087b2574cfeb5ed1e854b830ae5df282f"
+  },
+  {
+    "id": "graph-48",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397543",
+    "downloaded_filename": "48) 2024 chinese tourism.png",
+    "original": "originals/graphs/48) 2024 chinese tourism.png",
+    "text": "extracted/graph-48/text.txt",
+    "images": [
+      "originals/graphs/48) 2024 chinese tourism.png"
+    ],
+    "hyperlinks": [],
+    "bytes": 385323,
+    "sha256": "4171660964192d3330a7418a0f62fe20e03d63ebafc6f14ef16e19bc6b4ddb47"
+  },
+  {
+    "id": "graph-49",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397544",
+    "downloaded_filename": "49) 2023 world online.png",
+    "original": "originals/graphs/49) 2023 world online.png",
+    "text": "extracted/graph-49/text.txt",
+    "images": [
+      "originals/graphs/49) 2023 world online.png"
+    ],
+    "hyperlinks": [],
+    "bytes": 574744,
+    "sha256": "69f03b28192baaeb650df8e0a8f3011a1e83debec940578307075ed6c1c3409c"
+  },
+  {
+    "id": "graph-50",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397545",
+    "downloaded_filename": "50) 2023 time spent eating drinking.png",
+    "original": "originals/graphs/50) 2023 time spent eating drinking.png",
+    "text": "extracted/graph-50/text.txt",
+    "images": [
+      "originals/graphs/50) 2023 time spent eating drinking.png"
+    ],
+    "hyperlinks": [],
+    "bytes": 206484,
+    "sha256": "e8d75e20ba99f6bc17fcc8cc61e619f292756d02c163d03669eeb700afd41ece"
+  },
+  {
+    "id": "graph-51",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397546",
+    "downloaded_filename": "51) 2023 soft drinks markets.png",
+    "original": "originals/graphs/51) 2023 soft drinks markets.png",
+    "text": "extracted/graph-51/text.txt",
+    "images": [
+      "originals/graphs/51) 2023 soft drinks markets.png"
+    ],
+    "hyperlinks": [],
+    "bytes": 526724,
+    "sha256": "51fb6f4a49a029d26dcedeced5397615e245c2547d9cf67e22e0fbbbcd94dd28"
+  },
+  {
+    "id": "graph-52",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397547",
+    "downloaded_filename": "52) 2023 healthcare.png",
+    "original": "originals/graphs/52) 2023 healthcare.png",
+    "text": "extracted/graph-52/text.txt",
+    "images": [
+      "originals/graphs/52) 2023 healthcare.png"
+    ],
+    "hyperlinks": [],
+    "bytes": 669070,
+    "sha256": "89d3402d5a78ca69da41d9a64fe7b06907694cc1f61d9893b28daaa7d664ba83"
+  },
+  {
+    "id": "graph-53",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397548",
+    "downloaded_filename": "53) 2022 World Population.png",
+    "original": "originals/graphs/53) 2022 World Population.png",
+    "text": "extracted/graph-53/text.txt",
+    "images": [
+      "originals/graphs/53) 2022 World Population.png"
+    ],
+    "hyperlinks": [],
+    "bytes": 1167915,
+    "sha256": "7c7841ab6f52e3dba5174e06eafbd25051e34fd7cc12cfa06e79e20d3d8dbd5c"
+  },
+  {
+    "id": "graph-54",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397549",
+    "downloaded_filename": "54) 2024 Wanted- Most In Demand Jobs Over the Next Decade.docx",
+    "original": "originals/graphs/54) 2024 Wanted- Most In Demand Jobs Over the Next Decade.docx",
+    "text": "extracted/graph-54/text.txt",
+    "images": [
+      "extracted/graph-54/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 472944,
+    "sha256": "f7b0f6f758f0367aaef33d2dea9a28cf57df3fdd4c389eda06aa698cc0b8dec3"
+  },
+  {
+    "id": "graph-55",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397550",
+    "downloaded_filename": "55) 2024 What Americans Know About the Internet (1).docx",
+    "original": "originals/graphs/55) 2024 What Americans Know About the Internet (1).docx",
+    "text": "extracted/graph-55/text.txt",
+    "images": [
+      "extracted/graph-55/image1.jpeg"
+    ],
+    "hyperlinks": [],
+    "bytes": 538192,
+    "sha256": "40b230438b187a356db6330bc551b70f592838dd7ede6cd1cb3b5f96dd850857"
+  }
+]

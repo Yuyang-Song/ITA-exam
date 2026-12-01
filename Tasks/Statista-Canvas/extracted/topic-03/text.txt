@@ -1,0 +1,135 @@
+Summarizing Infographics for ITA Screening
+
+Goal: Prepare and deliver a concise, clear 2–3 minute summary of a Statista-style infographic for your ITA (International Teaching Assistant) Screening. Your summary should demonstrate your ability to:
+
+- Describe the infographic’s key features and structure.- Highlight specific data trends or points of interest.- Interpret the information by offering insights, conclusions, or implications.
+
+Presentation Structure
+
+1. Overview (General Description)
+
+Introduce the topic and title of the infographic. Explain what it shows and why it is relevant. Describe its structure (axes, categories, sections, or icons).
+
+2. Details (Trends and Highlights)
+
+Mention one or two significant trends, peaks, or contrasts. Avoid describing every number—focus on patterns.
+
+3. Interpretation (Meaning and Conclusion)
+
+Explain what the data suggest or imply. Connect the information to a larger context.
+
+Useful Vocabulary and Phrases
+
+Function
+
+Expressions
+
+Introducing the infographic
+
+The infographic provides an overview of... / This chart illustrates... / The purpose of this visual is to show...
+
+Describing structure
+
+The horizontal axis shows... / Each bar represents... / It’s divided into three main sections...
+
+Highlighting data
+
+One striking feature is... / It’s interesting to note that... / The highest proportion can be seen in...
+
+Describing change
+
+There was a steady increase from... / The rate dropped sharply after... / It remained relatively stable throughout...
+
+Comparing values
+
+X is twice as high as Y. / In contrast, the number for... is much lower. / Unlike A, B shows...
+
+Interpreting or concluding
+
+This indicates that... / It may suggest that... / Overall, we can conclude that...
+
+Common Grammar Issues
+
+Error
+
+Correction
+
+Tip
+
+The data shows...
+
+The data show...
+
+“Data” is plural.
+
+It increased 20%
+
+It increased by 20%
+
+Use 'by' for change amount; 'to' for the result.
+
+A rise of 10% in prices
+
+(Correct)
+
+Use 'of' after rise/fall.
+
+The number of people are...
+
+The number of people is...
+
+The subject is singular.
+
+According to me...
+
+In my opinion...
+
+Avoid 'according to me.'
+
+It depends of...
+
+It depends on...
+
+Use the correct preposition.
+
+Discourse Markers for Organization
+
+Use these to sound more fluent and structured:- Opening: Let’s take a look at... / To begin with... / This infographic focuses on...- Transitioning: Moving on to... / In terms of... / Another interesting point is...- Summarizing: Overall... / To sum up... / In conclusion...
+
+Mini Practice: Identify and Improve
+
+Task A: Identify which sentence is an overview, a trend, or an interpretation:
+
+1. The graph shows average weekly screen time by age group.
+
+2. People in their 20s spend nearly twice as much time on screens as those over 60.
+
+3. This suggests younger adults rely more on digital entertainment and work tools.
+
+Task B: Correct the grammar errors:
+
+1. The percentage increase to 40% in 2020.
+
+2. The data shows a steady decline.
+
+3. There was a fall by 5% in energy use.
+
+Sample 2-Minute Summary (Model)
+
+https://www.statista.com/chart/8376/the-most--and-least--worthwhile-degrees/ 
+
+The infographic titled “The Most (and Least) Worthwhile Degrees” presents survey data from 2017 in the United States regarding bachelor’s degree holders who responded whether their degree was “worthwhile”. The horizontal axis shows different fields of study, and the vertical axis shows the percentage of graduates selecting “yes, it was worthwhile”. The chart is divided into two contrasting sections: on the left are the fields with the highest positive responses, and on the right are those with the lowest.
+
+Starting with the fields at the high end, engineering degrees—such as mechanical engineering, civil engineering and electrical engineering—register very high scores, typically in the range of 85-90 % of graduates stating their degree was worthwhile. In particular, one field stands out with around 90 % or more saying “yes”. In contrast, on the low end the infographic lists degrees like fine arts, performing arts and theology, where only about 60-65 % of graduates responded positively. In other words, the gap between “most worthwhile” and “least worthwhile” is on the order of 20+ percentage points, which is substantial.
+
+Looking more closely, another pattern emerges: the fields with the highest positive responses tend to be technical or professionally oriented programs (engineering, computer science, etc.), whereas the lowest-scoring ones are more general, less technically specialized disciplines (for example, studio arts). This suggests a clear divide in perceived value according to the practical or technical orientation of the degree.
+
+Overall, the data indicate that graduates from technically oriented or engineering fields are far more likely to feel that their bachelor’s degree was a worthwhile investment, while those from more general liberal arts or arts-oriented fields are less likely to hold that view. This may imply that students, when choosing a major, should weigh not only personal interest but also labor-market relevance and practical applicability. Furthermore, for teaching assistants working with undergraduates—or advising prospective students—these findings can be an important talking point: encouraging students to ask not just “What am I interested in?” but also “What will yield value in the job market?” Finally, one could conclude that while a degree in the arts or humanities can still be meaningful, institutions and students may need to emphasize how transferable skills or additional credentials can enhance perceived value in those fields.
+
+Reflection Questions
+
+- What kind of visuals do you find easiest or hardest to summarize? Why?- What strategies can help you avoid reading directly from the screen?- Which grammar or pronunciation features do you need to focus on for your ITA screening?
+
+Homework / Preparation
+
+Choose one infographic from statista.com and prepare a 2–3 minute oral summary using this structure:1. Overview2. Trends3. InterpretationBring your notes to class for peer feedback and pronunciation practice.
