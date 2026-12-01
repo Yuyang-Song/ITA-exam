@@ -11,6 +11,8 @@
 
 ## 文件结构
 
+- [Canvas 新下载图表覆盖清单](Canvas-Graph-Coverage.md)：55 份课程图表中，26 份原图与现有题目一致；其余 29 份待逐图审核并补写答案。新下载原件位于 `../Statista-Canvas/`。
+- [T3 图表口语表达库](../Task3-Graph-Language/T3-expression-bank.zh.md)：比较、趋势、数字、解释及答问句型。
 - `individual/`：26 道题各自的 Markdown 与 DOCX；
 - `assets/`：从原题 DOCX 无损提取的 26 张图；
 - `combined/Task3-Graph-26-Model-Answers.zh.md`：全部答案合订 Markdown；

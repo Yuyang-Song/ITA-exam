@@ -21,6 +21,12 @@
 
 ### 本地课程补充资料
 
+[T4 Syllabus 口语练习](Tasks/Task4-Syllabus/README.md)：三门课完整示范、高频固定句型、学生提问应答及时间和评分的注意事项。
+
+[T3 课堂图表完整答案](Tasks/Task3-Graph-Standard-Answers-Class/README.md)：55 道课堂图表 + 48 道主题补充图，保留重复和来源顺序，附六步英文答案、中文辅助、逐题学术表达与 PDF/Word。
+
+[T3 图表口语表达库](Tasks/Task3-Graph-Language/T3-expression-bank.zh.md)：按讲解流程整理比较、comparable 等近义词、倍数与百分点、趋势、读数及答问句型，附已有题目的应用例句。
+
 [Canvas Statista 资料库](Tasks/Statista-Canvas/README.md)：73 份课程原件，包含 55 份图表练习、主题讲义和总结指导，附可检索文本、原图及来源索引，供 agent 整理 summary、表达和 example。
 
 ### 快速获取文件

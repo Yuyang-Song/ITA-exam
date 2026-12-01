@@ -1,0 +1,520 @@
+[
+  {
+    "canvas_id": "graph-01",
+    "filename": "1) Big Tech Keeps Getting Bigger .docx",
+    "original": "../Statista-Canvas/originals/graphs/1) Big Tech Keeps Getting Bigger .docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397496",
+    "existing_answer": {
+      "number": 1,
+      "title": "Big Tech Keeps Getting Bigger"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-02",
+    "filename": "3) E-books Still No Match For Printed Books .docx",
+    "original": "../Statista-Canvas/originals/graphs/3) E-books Still No Match For Printed Books .docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397497",
+    "existing_answer": {
+      "number": 2,
+      "title": "E-Books Still No Match for Printed Books"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-03",
+    "filename": "4) How Loyal Are Smart Phone Users_.docx",
+    "original": "../Statista-Canvas/originals/graphs/4) How Loyal Are Smart Phone Users_.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397498",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-04",
+    "filename": "6) Instagram-You just don't get it.docx",
+    "original": "../Statista-Canvas/originals/graphs/6) Instagram-You just don't get it.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397499",
+    "existing_answer": {
+      "number": 3,
+      "title": "Instagram. You Just Don’t Get It"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-05",
+    "filename": "8) Ready For the Delivery Revolution_ .docx",
+    "original": "../Statista-Canvas/originals/graphs/8) Ready For the Delivery Revolution_ .docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397500",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-06",
+    "filename": "10) The Countries Banning Plastic Bags .docx",
+    "original": "../Statista-Canvas/originals/graphs/10) The Countries Banning Plastic Bags .docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397501",
+    "existing_answer": {
+      "number": 4,
+      "title": "The Countries Banning Plastic Bags"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-07",
+    "filename": "11) The Most and Least Trusted People in the World.docx",
+    "original": "../Statista-Canvas/originals/graphs/11) The Most and Least Trusted People in the World.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397502",
+    "existing_answer": {
+      "number": 5,
+      "title": "The Most and Least Trusted People in the World"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-08",
+    "filename": "15) The Road to One Billion Users.docx",
+    "original": "../Statista-Canvas/originals/graphs/15) The Road to One Billion Users.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397503",
+    "existing_answer": {
+      "number": 6,
+      "title": "The Road to One Billion Users"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-09",
+    "filename": "16) The Uneven Covid-19 Rollout.docx",
+    "original": "../Statista-Canvas/originals/graphs/16) The Uneven Covid-19 Rollout.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397504",
+    "existing_answer": {
+      "number": 7,
+      "title": "The Uneven Covid-19 Vaccine Rollout"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-10",
+    "filename": "17) The World's Highest and Lowest Tuition Rates .docx",
+    "original": "../Statista-Canvas/originals/graphs/17) The World's Highest and Lowest Tuition Rates .docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397505",
+    "existing_answer": {
+      "number": 8,
+      "title": "The World’s Highest and Lowest Tuition Fees"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-11",
+    "filename": "18) US Inflation Hits Cars, Meats, and Lodging .docx",
+    "original": "../Statista-Canvas/originals/graphs/18) US Inflation Hits Cars, Meats, and Lodging .docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397506",
+    "existing_answer": {
+      "number": 9,
+      "title": "U.S. Inflation Hits Cars, Meats, Lodging"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-12",
+    "filename": "19) What's In The Cloud_ .docx",
+    "original": "../Statista-Canvas/originals/graphs/19) What's In The Cloud_ .docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397507",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-13",
+    "filename": "21) Where Pasta Is Not Always on the Menu.docx",
+    "original": "../Statista-Canvas/originals/graphs/21) Where Pasta Is Not Always on the Menu.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397508",
+    "existing_answer": {
+      "number": 10,
+      "title": "Where Pasta Is (Not) Always on the Menu"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-14",
+    "filename": "22) Where People Are Most Willing To Donate Blood .docx",
+    "original": "../Statista-Canvas/originals/graphs/22) Where People Are Most Willing To Donate Blood .docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397509",
+    "existing_answer": {
+      "number": 11,
+      "title": "Where People Are Most Willing to Donate Blood"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-15",
+    "filename": "23) Where Teacher's Spend the Most Time in the Classroom.docx",
+    "original": "../Statista-Canvas/originals/graphs/23) Where Teacher's Spend the Most Time in the Classroom.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397510",
+    "existing_answer": {
+      "number": 12,
+      "title": "Where Teachers Spend the Most Time in the Classroom"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-16",
+    "filename": "25) New Car Owners-Fuel Efficiency.docx",
+    "original": "../Statista-Canvas/originals/graphs/25) New Car Owners-Fuel Efficiency.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397511",
+    "existing_answer": {
+      "number": 13,
+      "title": "Fuel Efficiency Top Priority for New Car Owners"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-17",
+    "filename": "26) Podcasts Rising in Prominence .docx",
+    "original": "../Statista-Canvas/originals/graphs/26) Podcasts Rising in Prominence .docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397512",
+    "existing_answer": {
+      "number": 14,
+      "title": "Podcasts Rising in Prominence"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-18",
+    "filename": "27) The Countries that Love Coffee-to-go.docx",
+    "original": "../Statista-Canvas/originals/graphs/27) The Countries that Love Coffee-to-go.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397513",
+    "existing_answer": {
+      "number": 15,
+      "title": "The Countries That Love Coffee-To-Go"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-19",
+    "filename": "28) Wearables-1.docx",
+    "original": "../Statista-Canvas/originals/graphs/28) Wearables-1.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397514",
+    "existing_answer": {
+      "number": 16,
+      "title": "Consumer Spending on Wearables to Double by 2021"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-20",
+    "filename": "Countries-Highest Density of Robot Workers-Graph.docx",
+    "original": "../Statista-Canvas/originals/graphs/Countries-Highest Density of Robot Workers-Graph.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397515",
+    "existing_answer": {
+      "number": 17,
+      "title": "The Countries With The Highest Density Of Robot Workers"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-21",
+    "filename": "Family Matters-Graph.docx",
+    "original": "../Statista-Canvas/originals/graphs/Family Matters-Graph.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397516",
+    "existing_answer": {
+      "number": 19,
+      "title": "Family Matters"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-22",
+    "filename": "Delivery Options_ .docx",
+    "original": "../Statista-Canvas/originals/graphs/Delivery Options_ .docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397517",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-23",
+    "filename": "English the Global Language .docx",
+    "original": "../Statista-Canvas/originals/graphs/English the Global Language .docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397518",
+    "existing_answer": {
+      "number": 18,
+      "title": "English, The Global Language?"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-24",
+    "filename": "Friendships- Less is more .docx",
+    "original": "../Statista-Canvas/originals/graphs/Friendships- Less is more .docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397519",
+    "existing_answer": {
+      "number": 21,
+      "title": "Friendships: Less is Now More"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-25",
+    "filename": "Four Day Work Week .docx",
+    "original": "../Statista-Canvas/originals/graphs/Four Day Work Week .docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397520",
+    "existing_answer": {
+      "number": 20,
+      "title": "Are Four-Day Workweeks the Future?"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-26",
+    "filename": "How the world commutes .docx",
+    "original": "../Statista-Canvas/originals/graphs/How the world commutes .docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397521",
+    "existing_answer": {
+      "number": 22,
+      "title": "How the World Commutes"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-27",
+    "filename": "Meat and fish remain menus of choice.docx",
+    "original": "../Statista-Canvas/originals/graphs/Meat and fish remain menus of choice.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397522",
+    "existing_answer": {
+      "number": 23,
+      "title": "Meat & Fish Remain the Menus of Choice"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-28",
+    "filename": "The rapid rise of TikTok.docx",
+    "original": "../Statista-Canvas/originals/graphs/The rapid rise of TikTok.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397523",
+    "existing_answer": {
+      "number": 24,
+      "title": "The Rapid Rise of TikTok"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-29",
+    "filename": "What can make or break a job posting_.docx",
+    "original": "../Statista-Canvas/originals/graphs/What can make or break a job posting_.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397524",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-30",
+    "filename": "What do you want to be when you grow up_.docx",
+    "original": "../Statista-Canvas/originals/graphs/What do you want to be when you grow up_.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397525",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-31",
+    "filename": "Why people are quitting their jobs .docx",
+    "original": "../Statista-Canvas/originals/graphs/Why people are quitting their jobs .docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397526",
+    "existing_answer": {
+      "number": 25,
+      "title": "Why People Are Quitting Their Jobs"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-32",
+    "filename": "Workers want to stay put in home office .docx",
+    "original": "../Statista-Canvas/originals/graphs/Workers want to stay put in home office .docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397527",
+    "existing_answer": {
+      "number": 26,
+      "title": "Workers Want to Stay Put in Home Office"
+    },
+    "status": "existing_exact_image"
+  },
+  {
+    "canvas_id": "graph-33",
+    "filename": "33) The US Consumption Footprint.docx",
+    "original": "../Statista-Canvas/originals/graphs/33) The US Consumption Footprint.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397528",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-34",
+    "filename": "34) Electronics Industry Drives Robotics Revenu.docx",
+    "original": "../Statista-Canvas/originals/graphs/34) Electronics Industry Drives Robotics Revenu.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397529",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-35",
+    "filename": "35) Thanksgiving in 2023 .docx",
+    "original": "../Statista-Canvas/originals/graphs/35) Thanksgiving in 2023 .docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397530",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-36",
+    "filename": "36) Gifts For Friends & Family Top Black Friday Lists.docx",
+    "original": "../Statista-Canvas/originals/graphs/36) Gifts For Friends & Family Top Black Friday Lists.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397531",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-37",
+    "filename": "37) Wardrobe Overload- Many People Buy Clothes They Never Wear.docx",
+    "original": "../Statista-Canvas/originals/graphs/37) Wardrobe Overload- Many People Buy Clothes They Never Wear.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397532",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-38",
+    "filename": "38) Where Singles' Day Is Making Inroads.docx",
+    "original": "../Statista-Canvas/originals/graphs/38) Where Singles' Day Is Making Inroads.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397533",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-39",
+    "filename": "39) The Countries Which Have a Sweet Tooth.docx",
+    "original": "../Statista-Canvas/originals/graphs/39) The Countries Which Have a Sweet Tooth.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397534",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-40",
+    "filename": "40) STEM College Degrees Still Male-Dominated.docx",
+    "original": "../Statista-Canvas/originals/graphs/40) STEM College Degrees Still Male-Dominated.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397535",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-41",
+    "filename": "41) How Americans Take Advantage of 'Buy Now, Pay Later'.docx",
+    "original": "../Statista-Canvas/originals/graphs/41) How Americans Take Advantage of 'Buy Now, Pay Later'.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397536",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-42",
+    "filename": "42) 2022 in demand jobs of next decade.png",
+    "original": "../Statista-Canvas/originals/graphs/42) 2022 in demand jobs of next decade.png",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397537",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-43",
+    "filename": "43) 2024 work while sick.png",
+    "original": "../Statista-Canvas/originals/graphs/43) 2024 work while sick.png",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397538",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-44",
+    "filename": "44) 2024 website cookies.png",
+    "original": "../Statista-Canvas/originals/graphs/44) 2024 website cookies.png",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397539",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-45",
+    "filename": "45) 2024 popular wikepedia articles.png",
+    "original": "../Statista-Canvas/originals/graphs/45) 2024 popular wikepedia articles.png",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397540",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-46",
+    "filename": "46) 2024 nobel prize gender.png",
+    "original": "../Statista-Canvas/originals/graphs/46) 2024 nobel prize gender.png",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397541",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-47",
+    "filename": "47) 2024 common cold remedies.png",
+    "original": "../Statista-Canvas/originals/graphs/47) 2024 common cold remedies.png",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397542",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-48",
+    "filename": "48) 2024 chinese tourism.png",
+    "original": "../Statista-Canvas/originals/graphs/48) 2024 chinese tourism.png",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397543",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-49",
+    "filename": "49) 2023 world online.png",
+    "original": "../Statista-Canvas/originals/graphs/49) 2023 world online.png",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397544",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-50",
+    "filename": "50) 2023 time spent eating drinking.png",
+    "original": "../Statista-Canvas/originals/graphs/50) 2023 time spent eating drinking.png",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397545",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-51",
+    "filename": "51) 2023 soft drinks markets.png",
+    "original": "../Statista-Canvas/originals/graphs/51) 2023 soft drinks markets.png",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397546",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-52",
+    "filename": "52) 2023 healthcare.png",
+    "original": "../Statista-Canvas/originals/graphs/52) 2023 healthcare.png",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397547",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-53",
+    "filename": "53) 2022 World Population.png",
+    "original": "../Statista-Canvas/originals/graphs/53) 2022 World Population.png",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397548",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-54",
+    "filename": "54) 2024 Wanted- Most In Demand Jobs Over the Next Decade.docx",
+    "original": "../Statista-Canvas/originals/graphs/54) 2024 Wanted- Most In Demand Jobs Over the Next Decade.docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397549",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  },
+  {
+    "canvas_id": "graph-55",
+    "filename": "55) 2024 What Americans Know About the Internet (1).docx",
+    "original": "../Statista-Canvas/originals/graphs/55) 2024 What Americans Know About the Internet (1).docx",
+    "source_url": "https://utexas.instructure.com/courses/1450260/modules/items/16397550",
+    "existing_answer": null,
+    "status": "needs_review_and_answer"
+  }
+]
